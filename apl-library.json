@@ -1,20 +1,20 @@
 {
-  "name": "uplink",
-  "package": "uplink",
-  "version": "1.0.0",
-  "title": "مكتبة uplink — مكتبة uplink للغة APL للغة APL",
-  "description": "مكتبة uplink للغة APL. كلمات عربية للغة APL تلف حزمة uplink.",
-  "entry": "uplink_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "uplink"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "uplink"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-uplink"
+ "name": "uplink",
+ "package": "uplink",
+ "version": "1.0.0",
+ "title": "مكتبة uplink للغة APL",
+ "description": "مكتبة uplink للغة APL. كلمات عربية للغة APL تلف حزمة uplink.",
+ "entry": "uplink_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "uplink"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "uplink"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-uplink"
 }
