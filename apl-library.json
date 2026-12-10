@@ -3,7 +3,7 @@
  "package": "uplink",
  "version": "1.0.0",
  "title": "مكتبة uplink للغة APL",
- "description": "مكتبة uplink للغة APL. كلمات عربية للغة APL تلف حزمة uplink.",
+ "description": "عميل HTTP تصريحي بأسماء عربية: المسارات والمصادقة.",
  "entry": "uplink_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
